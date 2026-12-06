@@ -1,0 +1,37 @@
+/*
+  Специально для светлой темы при наличии класса.
+  Здесь окажутся стили, которые нужно переопределить принудительно,
+  переключая тему
+*/
+
+:root.theme-light {
+  --page-background-color: #fff1f7;
+  --page-background-image: url("../images/cover-image-light.png");
+  --text-color: #353430;
+  --accent-color: #ff8dcb;
+  --interface-color: #353430;
+  --interface-hover-color: rgba(53, 52, 48, 0.4);
+  --heading-color: #ffc2e6;
+  --on-accent-color: #353430;
+}
+
+.theme-light .header__rec {
+  display: none;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --page-background-color: #fff1f7;
+    --page-background-image: url("../images/cover-image-light.png");
+    --text-color: #353430;
+    --accent-color: #ff8dcb;
+    --interface-color: #353430;
+    --interface-hover-color: rgba(53, 52, 48, 0.4);
+    --heading-color: #ffc2e6;
+    --on-accent-color: #353430;
+  }
+
+  :root:not(.theme-dark) .header__rec {
+    display: none;
+  }
+}
